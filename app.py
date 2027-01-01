@@ -156,8 +156,8 @@ if st.button("Predict Digit", type="primary"):
                 width=150,
                 clamp=True
             )
-
-             model = load_model()
+            
+            model = load_model()
 
             with torch.no_grad():
 
